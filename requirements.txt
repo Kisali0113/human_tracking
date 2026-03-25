@@ -1,0 +1,5 @@
+ultralytics
+deep-sort-realtime
+pyrealsense2
+numpy
+opencv-python
